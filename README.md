@@ -51,6 +51,7 @@ This repository holds the public project information and the workflow that build
 - [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
+- [Kindle Keyboard](https://github.com/mitchivin/kindle-keyboard)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
